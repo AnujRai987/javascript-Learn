@@ -5,3 +5,5 @@ let city
 let phoneNumber = null
 
 console.table([typeof name,typeof age,typeof isLoggedIn,typeof city,typeof phoneNumber])
+
+
