@@ -11,3 +11,7 @@ console.log(Boolean(score));
 
 console.log(String(score));
 
+
+let x = 3
+console.log(x++);
+console.log(++x);
