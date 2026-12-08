@@ -23,10 +23,10 @@ const myar = new Array(1,2,3,0,4)
 
 console.log(myar.join('-'))
 
-// console.log(myar.slice(1,3))
-// console.log("A ", myar)
-// console.log(myar.splice(1,3))
-// console.log("B " ,myar)
+console.log(myar.slice(1,3))
+console.log("A ", myar)
+console.log(myar.splice(1,3))
+console.log("B " ,myar)
 
 console.table([myar.includes(3),
     myar.find((n)=> n<1),
@@ -34,3 +34,5 @@ console.table([myar.includes(3),
     myar.lastIndexOf(1)
     
 ])
+
+
