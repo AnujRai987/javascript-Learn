@@ -6,7 +6,7 @@ const dc_heros = ["Batman","Flash", "Superman"]
 // console.log(marvel_heros)
 
 // const all_heros = new Array(... marvel_heros, ...dc_heros)
-// console.log(all_heros)
+console.log(all_heros)
 
 const newArr = [1,2,3,[4,5],6,[7,[8,9]]]
 
